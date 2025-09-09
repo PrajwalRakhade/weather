@@ -5,7 +5,7 @@ import { useState } from 'react';
 export default function SearchBox({update}){
     let[city,setcity]=useState("");
 
-    let URL="https://api.openweathermap.org/data/2.5/weather"
+    let URL="https://api.openweathermap.org/data/2.5/weather" //what is ypur 
     const API_KEY="1369d1624ca28e2fc9429bc9440e6ed2"
      
     let getWeatherinfo=async()=>{
