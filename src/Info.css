@@ -1,0 +1,7 @@
+.infoh{
+    text-align: center;
+}
+.cantainer{
+    display: flex;
+    justify-content: center;
+}
